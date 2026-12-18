@@ -1,0 +1,18 @@
+Welcome to Sepehr Tech Company
+Founded in 2015, Tehran, Iran
+
+General inquiries: info@sepehrtech.com
+Phone: 021-88123456
+
+Sales Department
+Manager: Ali Rezaei
+Email: ali.rezaei@sepehrtech.co.ir
+Mobile: 09123456789
+
+Support Team
+Email: support@sepehrtech.com
+Hotline: (021) 77654321
+Mobile: +989351234567
+
+Our office is open from Saturday to Wednesday, 8:00 to 16:00.
+Invalid examples that must NOT be extracted: ali@@test, user@.com, 0912345
